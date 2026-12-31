@@ -1,8 +1,6 @@
 module github.com/doytowin/goooqo-demo
 
-go 1.23.0
-
-toolchain go1.23.1
+go 1.25.0
 
 require github.com/joho/godotenv v1.5.1 // indirect
 
@@ -16,5 +14,5 @@ require (
 
 require (
 	golang.org/x/sys v0.33.0 // indirect
-	golang.org/x/text v0.25.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
